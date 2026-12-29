@@ -12,15 +12,17 @@ Estudo independente, com assistência de IA, sobre 3.731 reclamações públicas
 
 ### [Análise de vendas](https://github.com/RafaelSantosxz/sales-data-analysis)
 
-**O produto mais vendido também gerou a maior receita?** Em uma amostra simulada de 10 unidades, os mouses representaram metade das vendas em quantidade. Já os dois notebooks responderam por **87,59% da receita**.
+**O produto mais vendido também gerou a maior receita?** Em uma amostra simulada de 10 unidades e R$ 6.850 de receita, os mouses representaram metade das vendas em quantidade. Já os dois notebooks responderam por **87,59% da receita**.
 
-Calculei a receita por produto com pandas, conferi os totais em SQLite e criei um painel no Power BI com filtro por categoria.
+Calculei a receita por produto com pandas, conferi os totais em SQLite e criei um painel no Power BI com filtro por categoria. Na revisão assistida por IA, 10 testes adicionais foram aprovados.
 
-[Análise em Python](https://github.com/RafaelSantosxz/sales-data-analysis/blob/main/sales_analysis.py) · [Consultas SQL](https://github.com/RafaelSantosxz/sales-data-analysis/blob/main/sales_analysis.sql) · [Painel do Power BI](https://github.com/RafaelSantosxz/sales-data-analysis/blob/main/Sales_Dashboard.pbix)
+[Case executivo em PDF](https://github.com/RafaelSantosxz/sales-data-analysis/blob/main/Portfolio_Rafael_Santos_Projeto_01.pdf) · [Análise em Python](https://github.com/RafaelSantosxz/sales-data-analysis/blob/main/sales_analysis.py) · [Consultas SQL](https://github.com/RafaelSantosxz/sales-data-analysis/blob/main/sales_analysis.sql) · [Painel do Power BI](https://github.com/RafaelSantosxz/sales-data-analysis/blob/main/Sales_Dashboard.pbix)
 
 ### [Cadastro de clientes](https://github.com/RafaelSantosxz/CRUD-client)
 
-Desenvolvi um sistema em Python para cadastrar, consultar, editar e excluir clientes. O sistema valida os dados de entrada, salva os registros em JSON e gera um relatório por faixa etária.
+Projeto de aprendizado em Python: cadastro, consulta, edição e exclusão de registros (CRUD), persistência em JSON e relatórios de idade e status. A versão original foi preservada; a edição v2 aprimorada com assistência de IA passou em **15 testes automatizados**. Demonstração com dados fictícios, sem dados de clientes reais.
+
+[Case em PDF](https://github.com/RafaelSantosxz/CRUD-client/blob/main/Portfolio_Rafael_Santos_Cadastro_Clientes.pdf) · [Aplicação v2](https://github.com/RafaelSantosxz/CRUD-client/blob/main/app.py) · [Validação técnica](https://github.com/RafaelSantosxz/CRUD-client/blob/main/TESTES.md)
 
 ## Ferramentas
 
